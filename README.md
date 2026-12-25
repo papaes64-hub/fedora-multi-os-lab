@@ -1,5 +1,9 @@
 # Fedora Multi-OS Lab / «Зоопарк систем»
 
+**Fedora 45 · December 2026** — [Золотой зоопарк. Право выбора](docs/sequoia-gold.ru.md) · [Golden Zoo. Freedom of choice](docs/sequoia-gold.en.md)
+
+## Fedora 44 · October 2026
+
 **English:** [Setup and verified results](README.en.md) · **Русский:** [Инструкция и проверенные результаты](README.ru.md)
 
 Practical multi-OS virtualization on a low-power **Intel N95** host running **Fedora 44**. A hands-on, community-oriented case study with reproducible configuration notes. Verified on **2026-10-28**.

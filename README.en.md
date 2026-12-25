@@ -1,5 +1,7 @@
 # Fedora 44 Multi-OS Lab — English guide
 
+Next chapter — [Fedora 45, Xfce and Sequoia GOLD](docs/sequoia-gold.en.md).
+
 **Validated on October 28, 2026** on Intel N95 (four physical cores), 32 GiB RAM, 2 TB SSD, Fedora 44 host. These are operator-confirmed findings, **not** hardware-independent guarantees.
 
 ## Verified matrix
